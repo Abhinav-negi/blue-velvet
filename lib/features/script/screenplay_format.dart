@@ -3,7 +3,7 @@ import 'dart:convert';
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-/// Block types in the standard order (plan/areas/06-script.md).
+/// Block types in the standard order.
 const elementTypes = [
   'scene_heading',
   'action',

@@ -14,3 +14,16 @@ build/
 
 # Flutter golden-test failure diffs
 test/**/failures/
+
+# Personal working notes and AI-agent files (not for the public repo)
+/ORCHESTRATOR.md
+/HANDOFF.md
+/INDEX.md
+/plan/
+/tasks/
+/docs/spikes/
+CLAUDE.md
+AGENTS.md
+.claude/
+handoff/
+graphify-out/
