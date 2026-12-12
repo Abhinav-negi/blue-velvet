@@ -22,6 +22,7 @@ test/**/failures/
 /plan/
 /tasks/
 /docs/spikes/
+/spikes/
 CLAUDE.md
 AGENTS.md
 .claude/
