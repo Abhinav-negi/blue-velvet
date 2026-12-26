@@ -1,13 +1,21 @@
 # Lynch
 
-An Android app (built with Flutter) for organising story ideas into film, YouTube and Shorts projects. Gemini turns rough notes into suggested changes, and nothing is applied until you approve it.
+An Android app for turning loose story ideas into film, YouTube and Shorts projects.
 
-<img src="test/features/beats/goldens/board.png" alt="Beat board" width="300">
+<p>
+  <img src="test/features/void/goldens/grid.png" height="420" alt="Infinite Void: a searchable grid of loose story ideas">
+  <img src="test/features/beats/goldens/board.png" height="420" alt="Beat board: beats grouped under Act 1, Act 2 and Act 3">
+  <img src="test/features/script/goldens/scene.png" height="420" alt="Script editor: a short scene in screenplay format, light theme">
+</p>
+
+<sub>Left to right: the idea inbox, the beat board and the script editor. These are reference images from the app's own widget tests, filled with sample data, not photos of a phone.</sub>
+
+Gemini turns rough notes into suggested changes to a project, and they wait for your approval. The exception: when you start a new project from a story idea, its first draft is filled in for you.
 
 ## Features
 
 - **Infinite Void**: an inbox of loose ideas. Filter, search and edit them, then send them to a project.
-- **AI proposals**: AI output arrives as a proposal you review as a diff. Approve, reject or defer it. Approved changes can be undone from the history.
+- **AI proposals**: notes you send to an existing project come back as a proposal you review as a diff. Approve, reject or defer it. Approved changes can be undone from the history.
 - **Beat board**: beats grouped by story-template slots. Includes built-in and custom templates, and you can switch templates.
 - **Script editor**: screenplay format for films, Say/Show columns for YouTube and Shorts.
 - **Storyboard**: frames per beat, each with shot details, notes and characters.
